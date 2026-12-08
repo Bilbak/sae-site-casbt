@@ -1,0 +1,89 @@
+/* Couleurs */
+:root{
+    --color: #9176FF;
+    --dark-color: #2b2b2b;
+    --dark-icon-color: #fff;
+    --light-color: #f7f7f7;
+    --light-icon-color: #FFDE59;
+}
+
+.btnDM{
+    background-color: #fff;
+    width: 5em;
+    height: 3em;
+    border-radius: 10em;
+    padding: 0 0.5em;
+    box-shadow: inset 0 8px 60px rgba(0,0,0, .05),
+                inset 0 8px 8px rgba(0,0,0, .05),
+                inset 0 -4px 4px rgba(0,0,0, .05);
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.btnDM_indicator{
+    background-color: var(--light-color);
+    width: 2em;
+    height: 2em;
+    border-radius: 50%;
+
+    position: absolute;
+
+    box-shadow: 0 8px 40px rgba(0,0,0, .2);
+
+    transition: transform .3s ease;
+}
+
+.btnDM_icon-container{
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btnDM_icon{
+    color: var(--light-icon-color);
+    /*font-size: 3rem;*/
+}
+
+/* -------------- ANIMATION ------------ */
+.btnDM_icon.animated{
+    animation: spin 0.5s;
+}
+
+@keyframes spin{
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.darkmode {
+    color: var(--light-color);
+    background-color: var(--dark-color);
+
+    /*background-color: rgb(14,17,17);*/
+}
+
+.darkmode time {
+    color: lightslategrey;
+}
+
+.darkmode .btnDM_indicator {
+    transform: translateX(3em);
+    background-color: var(--dark-color);
+    box-shadow: 0 8px 40px rgba(0,0,0, .1);
+}
+
+.darkmode .btnDM_icon {
+    color: var(--dark-icon-color);
+}
+
+.darkmode .btnDM{
+    box-shadow: inset 0 8px 60px rgba(0,0,0, .1),
+                inset 8px 0 8px rgba(0,0,0, .1),
+                inset 0 -4px 4px rgba(0,0,0, .1);
+}

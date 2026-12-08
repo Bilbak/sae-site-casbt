@@ -1,0 +1,433 @@
+#global, #blockCarte, #monFooter, #header, .navbar{
+    width: 97%;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+}
+
+#header{
+    display: block;
+	height: 600px;
+    object-fit: cover;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: auto;
+    width: 3%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 9999;
+    background-color: rgb(154, 188, 218);
+    border: 0.2px solid rgb(78, 78, 149);
+}
+
+.sidebar-item {
+    width: 100%;
+    height: calc(100% / 12);
+    display: flex;
+    cursor: pointer;
+    border-bottom: 1px solid  rgb(78, 78, 149);
+    box-sizing: border-box;
+    writing-mode: vertical-rl;
+    font-size: 10.5px;
+    align-items: center; 
+    text-align: center; 
+    color: white;
+    font-family: 'Inter';
+    flex-direction: column; 
+    justify-content: center; 
+    white-space: normal; 
+    word-break: break-word;
+    font-weight: 200 !important;
+}
+  
+.sidebar-item:hover {
+    background-color: rgb(62, 142, 207) !important;
+}
+
+#blockCarte{
+    background-color: rgb(78, 78, 149);
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+#titreCarte {
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+#carteInteractive{
+    width: 45%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#CASBT{
+    fill: rgb(154, 188, 218);
+    stroke: white;
+    stroke-width: 200px;
+    transition: fill 0.3s;
+}
+
+#flop{
+    fill: lightgrey;
+    stroke-width: 0;
+}
+
+#BASSE-TERRE:hover,
+#BAILLIF:hover,
+#BOUILLANTE:hover,
+#CAPESTERRE-BELLE-EAU:hover,
+#GOURBEYRE:hover,
+#SAINT-CLAUDE:hover,
+#TERRE-DE-BAS:hover,
+#TERRE-DE-HAUT:hover,
+#TROIS-RIVIERES:hover,
+#VIEUX-FORT:hover,
+#VIEUX-HABITANTS:hover{
+    fill: rgb(62, 142, 207);
+}
+
+#legende {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    border: 1px solid #000;
+    font-size: 12px;
+    padding: 2px;
+}
+
+#titreCommune{
+    text-align: center;
+    margin-top: 100px;
+    font-size: 36px;
+    font-weight: bold;
+    color: #333333;
+    text-align: center;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+#block1,  #block2{
+    display: flex;
+    margin-top : 80px;
+}
+
+#block1 img{
+    margin: auto 5%;
+    max-width : 30%;
+}
+
+#block1 p1{
+    margin : auto 5%;
+	text-align: justify;
+}
+
+#block2 img{
+    margin: auto 10%;
+	height: 285px;
+}
+
+#block2 p1{
+    margin : auto;
+	text-align: justify;
+    line-height: 1.2em;
+}
+
+#LieuxNotables, #Activités{
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 50px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #666666;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #cccccc;
+}
+
+.carousel-caption{
+    background-color: 	rgb(105,105,105, 0.3);
+}
+
+.carousel-caption h4{
+    color:white;
+    opacity: 0.8;
+}
+
+.carousel-indicators {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.carousel-indicators li {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.carousel-indicators li.active {
+    background-color: #777777;
+    opacity: 1;
+}
+
+#Activites{
+    display: flex;
+}
+
+#Activite{
+    width: 15%;
+    margin: auto auto 30px auto;
+}
+
+#Activite img{
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+#Activite img:hover {
+    transform: scale(1.1);
+}
+
+#Activite h6{
+    text-align: center;
+    margin: auto;
+}
+
+
+
+@media screen and (max-width: 1024px){
+
+    #header{
+        height: 400px;
+    }
+
+    .sidebar-item{
+        font-size: 9px;
+        line-height: 1;
+    }
+
+    #blockCarte{
+        padding-top: 27px;
+        padding-bottom: 27px;
+    }
+
+    #titreCarte {
+        font-size: 28px;
+        margin-bottom: 35px;
+    }
+
+    #CASBT{
+        stroke-width: 150px;
+    }
+
+    #carteInteractive{
+        width: 38%;
+    }
+
+    #legende {
+        border: 0.75px solid #000;
+        font-size: 10px;
+        padding: 1px;
+    }
+
+    #titreCommune{
+        margin-top: 65px;
+        font-size: 30px;
+        letter-spacing: 1.75px;
+        line-height: 1.1;
+        text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2);
+    }
+
+    #block1,  #block2{
+        margin-top : 40px; 
+    }
+
+    #block1 img{
+        max-width : 25%;
+    }
+    
+    #block1 p1{
+        font-size: 12px;
+    }
+    
+    #block2 img{
+        height: 200px;
+        margin: auto;
+    }
+    
+    #block2 p1{
+        font-size: 12px;
+        margin: auto;
+    }
+    
+    #LieuxNotables, #Activités{
+        margin-top: 55px;
+        margin-bottom: 28px;
+        font-size: 20px;
+        letter-spacing: 0.9px;
+        border-bottom: 1.7px solid #cccccc;
+    }
+    
+    .carousel-indicators li {
+        width: 8px;
+        height: 8px;
+        margin: 0 4px;
+    }
+
+    .carousel-caption h4{
+        font-size: 18px;
+    }
+    
+    #Activite{
+        margin: auto auto 20px auto;
+    }
+    
+    
+    #Activite h6{
+        font-size: 12px;
+    }
+
+}
+
+@media screen and (max-width: 700px){
+
+    #global, #blockCarte, #monFooter, #header{
+        width: 96%;
+    }
+
+    #header{
+        height: 250px;
+    }
+
+    .sidebar{
+        width: 4%;
+    }
+
+    .sidebar-item{
+        font-size: 8px;
+    }
+
+    #blockCarte{
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    #titreCarte {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+
+    #CASBT{
+        stroke-width: 125px;
+    }
+
+    #carteInteractive{
+        width: 35%;
+    }
+
+    #legende {
+        border: 0.6px solid #000;
+        font-size: 8px;
+        padding: 0.7px;
+    }
+
+    #titreCommune{
+        margin-top: 40px;
+        font-size: 20px;
+        letter-spacing: 1.5px;
+        line-height: 1.05;
+        text-shadow: 1.5px 1.5px 2px rgba(0, 0, 0, 0.2);
+        margin-bottom : 0;
+    }
+
+    #block1{
+        flex-direction: column;
+    }
+
+    #block1,  #block2{
+        margin-top : 30px; 
+    }
+
+    #block1 img{
+        display: block;
+        margin: auto;
+        margin-top: 0;
+        margin-bottom : 30px; 
+    }
+    
+    #block1 p1{
+        width: 80%;
+        margin: auto;
+        font-size: 9px;
+    }
+    
+    #block2 img{
+        height: 100px;
+    }
+    
+    #block2 p1{
+        font-size: 9px;
+        letter-spacing: 0px;
+    }
+    
+    #LieuxNotables, #Activités{
+        margin-top: 40px;
+        margin-bottom: 20px;
+        font-size: 15px;
+        letter-spacing: 0.8px;
+        border-bottom: 1.5px solid #cccccc;
+    }
+    
+    
+    .carousel-indicators li {
+        width: 6px;
+        height: 6px;
+        margin: 0 3px;
+    }
+
+    #Activites{
+        flex-wrap: wrap;
+    }
+    
+    #Activite{
+        width: 45%;
+    }
+
+    #Activite img{
+        width: 30%;
+        margin: 0 35%;
+    }
+    
+    
+    #Activite h6{
+        font-size: 9px;
+    }
+
+}
+
+
+
+
+
+  
+

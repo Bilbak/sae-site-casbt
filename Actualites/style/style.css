@@ -1,0 +1,254 @@
+body {
+	margin: 0;
+	padding: 0;
+}
+
+#contenu {
+	width: 97%;
+	margin-top: 135px;
+	margin-left: 10px;
+	font-family: 'Andada Pro', serif;
+}
+
+#principal {
+	float: left;
+	width: 77%;
+}
+
+a:link { text-decoration: none; }
+
+
+a:visited { text-decoration: none; }
+
+
+a:hover { text-decoration: none; }
+
+
+a:active { text-decoration: none; }
+
+a {color: -moz-default-color}
+
+.premiers_titres {
+	margin: auto;
+}
+
+#article_img_d img {
+	float: right;
+	width: 75%;
+}
+
+#article_img_g {
+	float: left;
+	width: 60%;
+}
+
+#article_img_g img {
+	width: 90%;
+	height: auto;
+}
+
+.double_trait {
+	clear: both;
+	margin: 1px auto;
+}
+
+article {
+	margin-bottom: 10px;
+}
+
+article img {
+	width: 750px;
+	height: auto;
+	margin: 10px;
+	border-radius: 15px;
+}
+
+#article_sans_img_d {
+	float: right;
+	width: 40%;
+}
+
+#principal .petit_article_img {
+	float: left;
+	width: 30%;
+	margin-right: 1%;
+	margin-left: 1%;
+}
+
+.petit_article_img .titreArticle{
+	margin-top: 10px;
+}
+
+.petit_article_img img{
+	display: flex;
+	height: 200px;
+	margin: 5px auto auto;
+	width: 100%;
+}
+
+#secondaire .petit_article_img img {
+	width: 100%;
+}
+
+.ligne_3_articles_sans_img {
+	float: left;
+}
+
+#principal .ligne_3_articles_sans_img .article_sans_img {
+	float: left;
+	width: 30%;
+	margin-left: 1%;
+	margin-right: 1%;
+}
+
+.petit_trait {
+	border-top: 1px solid lightgrey;
+}
+
+#secondaire {
+	float: right;
+	width: 20%;
+}
+
+.categorie {
+	color: #00eaff;
+	margin-bottom: 1px;
+}
+
+.resume {
+	margin-bottom: 10px;
+}
+
+time {
+	color: grey;
+	font-size: 12px;
+}
+
+.petit_format, .format_telephone {
+	display: none;
+}
+
+li article h2 {
+	margin-bottom: 10px;
+}
+
+/* Tablette */
+@media screen and (max-width: 1290px) {
+	#contenu {
+		margin-top: 151px;
+	}
+
+	#principal {
+		float: none;
+		width: 100%;
+	}
+
+	#secondaire {
+		float: none;
+		width: 100%;
+	}
+
+	#article_img_g {
+		float: none;
+		width: 100%;
+	}
+
+	#article_img_g img {
+		margin: 10px auto;
+		display: block;
+	}
+
+	#article_img_d img{
+		float: none;
+		margin: 10px auto;
+		display: block;
+	}
+
+	#article_sans_img_d {
+		float: none;
+		width: 100%;
+	}
+
+	.petit_format {
+		display: block;
+	}
+
+	.grand_format {
+		display: none;
+	}
+
+	#principal .petit_article_img img {
+		width: 75%;
+		height: 100px;
+	}
+
+	.ligne_3_articles_sans_img {
+		float: none;
+	}
+
+	#principal .ligne_3_articles_sans_img .article_sans_img {
+		float: none;
+		width: 100%
+	}
+
+	#secondaire .petit_article_img {
+		float: left;
+		width: 100%;
+	}
+
+	#secondaire .petit_article_img img {
+		float: right;
+	}
+}
+
+
+/* Téléphone */
+@media screen and (max-width: 600px) {
+	article img {
+		width: 100%;
+		margin: 5px;
+	}
+
+	.resume {
+		margin-top: 5px;
+	}
+
+	.titreArticle {
+		margin: 5px;
+	}
+
+	.categorie {
+		margin-top: auto;
+	}
+
+	.format_telephone {
+		display: block;
+	}
+
+	#principal .petit_article_img {
+		width: 100%;
+	}
+
+	#principal .petit_article_img img, #secondaire .petit_article_img img {
+		float: right;
+		width: 50%;
+		height: auto;
+		margin-top: 7%;
+	}
+
+
+}
+/*
+@media (prefers-color-scheme: dark) {
+	body {
+		color: #fff;
+		/*background-color: rgb(0, 0, 32);
+
+		background-color: rgb(14,17,17);
+
+	}
+	time {
+		color: lightslategrey;
+	}
+}
+*/
